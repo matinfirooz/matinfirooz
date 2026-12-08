@@ -4,13 +4,13 @@
 
 ## About Me
 
-Computer Engineering Researcher  
-AI Hardware Accelerator Designer 
+I am an M.Sc. student in Computer Engineering at Shahid Beheshti University and a Research Assistant at the Institute for Research in Fundamental Sciences (IPM).
 
 My research interests include:
 
-- Artificial intelligence and deep learning
-- Computer vision and visual understanding
-- Efficient AI algorithms and model optimization
-- AI acceleration and hardware-aware design
-- Edge intelligence and scalable machine learning systems
+- Large Language Models and Natural Language Processing
+- Language Model Interpretability and Factual Knowledge
+- Semantic Representations and Compositionality
+- Model Reliability and Counterfactual Evaluation
+- Transformer and State-Space Model Architectures
+- Efficient Neural Computation and Hardware–Software Co-Design
