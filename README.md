@@ -5,3 +5,11 @@
 ## About Me
 
 I am an M.Sc. student in Computer Engineering at Shahid Beheshti University and a Research Assistant at the Institute for Research in Fundamental Sciences (IPM).
+
+### Research Interests
+
+- Computer Architecture and AI Hardware Accelerators
+- Hardware–Algorithm Co-Design
+- Energy-Efficient Computing and Memory Architectures
+- Approximate Computing and Low-Precision Arithmetic
+- ASIC/FPGA Design and Digital VLSI
